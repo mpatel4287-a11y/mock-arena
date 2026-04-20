@@ -1,0 +1,710 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Solo Leveling System Theme */
+  --system-blue: #00f2ff;
+  --system-blue-glow: rgba(0, 242, 255, 0.4);
+  --void-black: #050505;
+  --rank-e: #666666;
+  --rank-d: #22c55e;
+  --rank-c: #3b82f6;
+  --rank-b: #a855f7;
+  --rank-a: #ef4444;
+  --rank-s: #fbbf24;
+  --system-glass: rgba(0, 20, 40, 0.7);
+
+  /* Fallbacks for Tailwind components relying on old vars temporarily */
+  --neon-cyan: var(--system-blue);
+  --neon-magenta: var(--rank-a);
+  --neon-gold: var(--rank-s);
+  --neon-red: var(--rank-a);
+  --bg-dark: var(--void-black);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--void-black);
+  color: #ffffff;
+  overflow-x: hidden;
+  min-height: 100vh;
+  position: relative;
+  font-size: 16px;
+}
+
+/* Dungeon Background Pattern */
+.dungeon-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  background-color: var(--void-black);
+  background-image:
+    linear-gradient(45deg, #151515 25%, transparent 25%),
+    linear-gradient(-45deg, #151515 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #151515 75%),
+    linear-gradient(-45deg, transparent 75%, #151515 75%);
+  background-size: 64px 64px;
+  background-position: 0 0, 0 32px, 32px -32px, -32px 0px;
+}
+
+/* Atmospheric Darkness Gradient */
+.dungeon-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  background: radial-gradient(circle at 50% 50%, rgba(0, 242, 255, 0.05), rgba(0, 0, 0, 0.8) 70%);
+  pointer-events: none;
+}
+
+/* Stone Panels */
+.stone-panel {
+  background: var(--system-glass);
+  border: 6px solid;
+  border-image-slice: 2;
+  border-image-width: 2;
+  border-image-repeat: stretch;
+  border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="%2300f2ff" /></svg>');
+  /* Solid box shadow for chunky 16-bit physical depth */
+  box-shadow:
+    inset -6px -6px 0px rgba(0, 0, 0, 0.6),
+    inset 6px 6px 0px rgba(255, 255, 255, 0.1),
+    10px 10px 0px rgba(0, 0, 0, 0.5);
+  border-radius: 0;
+  /* Removing glass curves for sharp pixels */
+  transition: transform 0.2s;
+  position: relative;
+}
+
+/* We still need glass-panel for legacy mapping unless we change all components. 
+   Mapping glass-panel -> stone-panel look for backwards compat. */
+.glass-panel {
+  background: var(--system-glass);
+  border: 4px solid var(--system-blue);
+  box-shadow: inset -4px -4px 0px rgba(0, 0, 0, 0.6), inset 4px 4px 0px rgba(255, 255, 255, 0.1), 8px 8px 0px rgba(0, 0, 0, 0.5);
+  border-radius: 0;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* Pixel Typography */
+.neon-text-cyan {
+  color: var(--system-blue);
+  text-shadow: 2px 2px 0px var(--system-blue-glow), 4px 4px 0px rgba(0, 0, 0, 0.8);
+}
+
+.neon-border-cyan {
+  border-color: var(--system-blue) !important;
+}
+
+/* Gaming Button -> System Button Legacy */
+.btn-gaming {
+  padding: 12px 24px;
+  background: rgba(0, 242, 255, 0.05);
+  border: 1px solid var(--system-blue);
+  color: var(--system-blue);
+  cursor: pointer;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 0;
+  backdrop-filter: blur(4px);
+}
+
+.btn-gaming:hover:not(:disabled) {
+  background: var(--system-blue);
+  color: var(--void-black);
+  box-shadow: 0 0 25px var(--system-blue);
+  transform: translateY(-2px);
+}
+
+.btn-gaming:active {
+  transform: translateY(6px);
+  box-shadow: none;
+}
+
+/* Solo Leveling System UI Components */
+.system-window {
+  background: rgba(5, 5, 5, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 242, 255, 0.3);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(0, 242, 255, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.glitch-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 2;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+.mote-particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: var(--system-blue);
+  border-radius: 50%;
+  filter: blur(1px);
+  pointer-events: none;
+  animation: float-mote 10s linear infinite;
+}
+
+@keyframes float-mote {
+  0% { transform: translateY(100vh) translateX(0); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(-100px) translateX(20px); opacity: 0; }
+}
+
+.system-window::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--system-blue), transparent);
+  animation: scanline 3s linear infinite;
+}
+
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(1000%);
+  }
+}
+
+.system-header {
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--system-blue);
+  text-shadow: 0 0 10px var(--system-blue-glow);
+}
+
+.btn-system {
+  background: transparent;
+  border: 1px solid var(--system-blue);
+  color: var(--system-blue);
+  font-family: 'Orbitron', sans-serif;
+  padding: 10px 25px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  cursor: pointer;
+}
+
+.btn-system:hover {
+  background: var(--system-blue);
+  color: var(--void-black);
+  box-shadow: 0 0 30px var(--system-blue);
+  transform: translateY(-2px);
+}
+
+/* Level Node overrides */
+.group:hover .animate-spin-slow {
+  animation: none !important;
+}
+
+/* HP Bars - Retro RPG Style */
+.hp-bar-container {
+  width: 100%;
+  height: 24px;
+  background: #000;
+  border: 4px solid var(--system-blue);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.5);
+}
+
+.hp-bar-fill {
+  height: 100%;
+  transition: width 0.2s step-end;
+  /* Cinematic Dungeon Gate Entrance */
+}
+
+.dungeon-entrance-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.stone-tablet {
+  background: #111;
+  border: 12px solid #333;
+  border-image: repeating-linear-gradient(45deg, #444, #444 2px, #222 2px, #222 4px) 12;
+  box-shadow: 0 0 100px rgba(0, 0, 0, 1), 0 0 30px rgba(255, 100, 0, 0.1);
+  position: relative;
+  z-index: 20;
+}
+
+/* User Asset Specific Animations */
+/* Blocky stepping animation instead of smooth */
+
+.player-hp {
+  background: #00cc00;
+  /* Classic Green */
+  border-top: 4px solid #33ff33;
+  box-shadow: none;
+}
+
+.enemy-hp {
+  background: #cc0000;
+  /* Classic Red */
+  border-top: 4px solid #ff3333;
+  box-shadow: none;
+}
+
+/* Cinematic Dungeon Gate Entrance */
+.dungeon-entrance-container {
+  min-height: 100vh;
+  background: #050505;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.dungeon-gate-arch {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100vw;
+  height: 100vh;
+  border: 120px solid transparent;
+  border-top-color: #1a1a1a;
+  border-image: linear-gradient(to bottom, #222, #000) 1;
+  border-radius: 50% 50% 0 0 / 10% 10% 0 0;
+  box-shadow: inset 0 0 200px #000, 0 0 100px #000;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.dungeon-vignette {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 20%, rgba(0, 0, 0, 0.9) 100%);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.gate-torch {
+  position: absolute;
+  width: 100px;
+  filter: drop-shadow(0 0 30px rgba(0, 242, 255, 0.4));
+  z-index: 6;
+}
+
+.gate-torch.left {
+  left: 15%;
+  top: 40%;
+}
+
+.gate-torch.right {
+  right: 15%;
+  top: 40%;
+}
+
+.stone-tablet {
+  background: #111;
+  border: 8px solid #333;
+  border-image: repeating-linear-gradient(45deg, #444, #444 2px, #222 2px, #222 4px) 8;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+  position: relative;
+  z-index: 20;
+}
+
+/* Organic Monster Animations */
+.user-dragon-cinematic {
+  animation: dragon-complex-flap 2.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 25px rgba(255, 40, 0, 0.4));
+  transform-origin: center center;
+}
+
+.user-ghost-cinematic {
+  animation: ghost-organic-drift 6s ease-in-out infinite;
+  filter: drop-shadow(0 0 15px rgba(100, 200, 255, 0.2));
+  opacity: 0.7;
+}
+
+.user-spider-cinematic {
+  animation: spider-web-swing 3s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+/* 4-Stage Organic Wing Flap */
+@keyframes dragon-complex-flap {
+  0% {
+    transform: scaleY(1) translateY(0) rotate(0deg);
+  }
+
+  25% {
+    transform: scaleY(1.1) translateY(-15px) rotate(-2deg);
+  }
+
+  /* Power Stroke Up */
+  50% {
+    transform: scaleY(0.7) translateY(10px) rotate(2deg);
+  }
+
+  /* Recovery Down */
+  75% {
+    transform: scaleY(0.9) translateY(0px) rotate(-1deg);
+  }
+
+  /* Glide */
+  100% {
+    transform: scaleY(1) translateY(0) rotate(0deg);
+  }
+}
+
+/* Unpredictable Ethereal Drift */
+@keyframes ghost-organic-drift {
+  0% {
+    transform: translate(0, 0) rotate(-2deg) scale(1);
+    opacity: 0.6;
+  }
+
+  33% {
+    transform: translate(20px, -40px) rotate(3deg) scale(1.05);
+    opacity: 0.8;
+  }
+
+  66% {
+    transform: translate(-15px, -20px) rotate(-4deg) scale(0.95);
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: translate(0, 0) rotate(-2deg) scale(1);
+    opacity: 0.6;
+  }
+}
+
+/* Vertical Web Swinging */
+@keyframes spider-web-swing {
+  0% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+  50% {
+    transform: translateY(60px) rotate(5deg);
+  }
+
+  100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+}
+
+/* Dungeon Atmosphere Overlays */
+.dungeon-mist {
+  position: fixed;
+  inset: 0;
+  background: url('https://www.transparenttextures.com/patterns/black-linen.png');
+  opacity: 0.1;
+  pointer-events: none;
+  z-index: 50;
+}
+
+/* Rank Badge Styles */
+.rank-badge {
+  padding: 4px 12px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  font-size: 1.2rem;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+}
+
+.rank-E {
+  background: var(--rank-e);
+  color: white;
+}
+
+.rank-D {
+  background: var(--rank-d);
+  color: white;
+}
+
+.rank-C {
+  background: var(--rank-c);
+  color: white;
+}
+
+.rank-B {
+  background: var(--rank-b);
+  color: white;
+}
+
+.rank-A {
+  background: var(--rank-a);
+  color: white;
+}
+
+.rank-S {
+  background: var(--rank-s);
+  color: black;
+  box-shadow: 0 0 20px var(--rank-s), 0 0 40px rgba(251, 191, 36, 0.3);
+  text-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.glow-rank-S { filter: drop-shadow(0 0 10px var(--rank-s)); }
+.glow-rank-A { filter: drop-shadow(0 0 10px var(--rank-a)); }
+.glow-rank-B { filter: drop-shadow(0 0 10px var(--rank-b)); }
+
+
+/* Animation Overlays */
+.system-ripple {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 0%, rgba(0, 242, 255, 0.05) 100%);
+  pointer-events: none;
+  z-index: 52;
+}
+
+.cinematic-vignette {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 30%, rgba(0, 0, 0, 0.8) 100%);
+  pointer-events: none;
+  z-index: 51;
+}
+
+/* Cinematic Scenery Classes */
+.flying-dragon-cinematic {
+  animation: wings-wave 0.8s ease-in-out infinite alternate;
+  transform-origin: top center;
+  filter: drop-shadow(15px 25px 0px rgba(0, 0, 0, 0.4));
+  z-index: 50;
+}
+
+.floating-ghost-cinematic {
+  animation: bobbing 6s ease-in-out infinite alternate;
+  filter: drop-shadow(5px 5px 0px rgba(0, 0, 0, 0.2));
+  z-index: 40;
+}
+
+@keyframes wings-wave {
+  0% {
+    transform: scaleY(1) rotate(0deg);
+  }
+
+  100% {
+    transform: scaleY(0.5) rotate(10deg);
+  }
+}
+
+@keyframes bobbing {
+  0% {
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  100% {
+    transform: translateY(-40px) rotate(2deg);
+  }
+}
+
+/* Common Scenery Setup */
+.scenery {
+  position: absolute;
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+
+/* Scurrying Rat - Realistic Scuttle */
+.scurrying-rat {
+  width: 60px;
+  bottom: 5px;
+  animation: scurry 15s linear infinite, scuttle-legs 0.2s steps(4) infinite;
+  z-index: 10;
+  filter: drop-shadow(4px 4px 0 rgba(0, 0, 0, 0.5));
+}
+
+@keyframes scuttle-legs {
+
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+
+  50% {
+    transform: scaleY(0.9) skewX(2deg);
+  }
+}
+
+@keyframes scurry {
+  0% {
+    left: -10vw;
+    transform: scaleX(-1);
+  }
+
+  49% {
+    left: 110vw;
+    transform: scaleX(-1);
+  }
+
+  50% {
+    left: 110vw;
+    transform: scaleX(1);
+  }
+
+  99% {
+    left: -10vw;
+    transform: scaleX(1);
+  }
+
+  100% {
+    left: -10vw;
+    transform: scaleX(-1);
+  }
+}
+
+/* Hanging Bat */
+.hanging-bat {
+  width: 60px;
+  top: 0;
+  animation: hang 2s ease-in-out infinite, bat-breath 4s ease-in-out infinite;
+  z-index: 20;
+}
+
+@keyframes bat-breath {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1, 0.9);
+  }
+}
+
+@keyframes hang {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+/* Spider Web */
+.spider-web {
+  width: 250px;
+  top: 0;
+  opacity: 0.4;
+  z-index: 5;
+}
+
+/* Firelamp */
+.firelamp {
+  width: 80px;
+  animation: flicker 0.2s infinite alternate;
+  z-index: 10;
+}
+
+@keyframes flicker {
+  0% {
+    opacity: 0.8;
+    filter: drop-shadow(0 0 10px var(--fire-orange));
+  }
+
+  100% {
+    opacity: 1;
+    filter: drop-shadow(0 0 30px var(--fire-yellow));
+  }
+}
+
+/* Combat Visuals */
+.flash-correct {
+  animation: flash-gold 0.3s step-end;
+}
+
+@keyframes flash-gold {
+  0% {
+    background: var(--dungeon-dark);
+  }
+
+  50% {
+    background: var(--fire-yellow);
+  }
+
+  100% {
+    background: var(--dungeon-dark);
+  }
+}
+
+.flash-incorrect {
+  animation: flash-blood 0.3s step-end;
+}
+
+@keyframes flash-blood {
+  0% {
+    background: var(--dungeon-dark);
+  }
+
+  50% {
+    background: var(--dungeon-blood);
+  }
+
+  100% {
+    background: var(--dungeon-dark);
+  }
+}
+
+/* Utility layout resets for large VT323 typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1;
+  letter-spacing: 2px !important;
+}
+
+/* Custom Scrollbar Blocky */
+::-webkit-scrollbar {
+  width: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dungeon-dark);
+  border-left: 4px solid var(--border-stone);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-highlight);
+  border: 2px solid var(--border-stone);
+}

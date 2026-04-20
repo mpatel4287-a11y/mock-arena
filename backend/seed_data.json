@@ -1,0 +1,344 @@
+[
+    {
+        "category": "CSE",
+        "topic": "Data Structures",
+        "difficulty": "Advanced",
+        "questions": [
+            {
+                "q": "What is the time complexity of searching for an element in a balanced Binary Search Tree?",
+                "options": [
+                    "O(log n)",
+                    "O(n)",
+                    "O(n log n)",
+                    "O(1)"
+                ],
+                "correct": "O(log n)"
+            },
+            {
+                "q": "Which data structure is most heavily used in a Breadth-First Search (BFS) algorithm?",
+                "options": [
+                    "Queue",
+                    "Stack",
+                    "Priority Queue",
+                    "Linked List"
+                ],
+                "correct": "Queue"
+            },
+            {
+                "q": "In a Hash Table, what is the process of handling two keys hashing to the same index called?",
+                "options": [
+                    "Collision Resolution",
+                    "Key Mapping",
+                    "Load Balancing",
+                    "Index Chaining"
+                ],
+                "correct": "Collision Resolution"
+            },
+            {
+                "q": "What is the worst-case time complexity of QuickSort?",
+                "options": [
+                    "O(n^2)",
+                    "O(n log n)",
+                    "O(n)",
+                    "O(1)"
+                ],
+                "correct": "O(n^2)"
+            },
+            {
+                "q": "Which data structure is typically used to implement an LRU cache?",
+                "options": [
+                    "HashMap and Doubly Linked List",
+                    "Binary Search Tree",
+                    "Min-Heap",
+                    "Stack"
+                ],
+                "correct": "HashMap and Doubly Linked List"
+            }
+        ]
+    },
+    {
+        "category": "Robotics",
+        "topic": "Kinematics",
+        "difficulty": "Advanced",
+        "questions": [
+            {
+                "q": "What does Forward Kinematics calculate?",
+                "options": [
+                    "End-effector position given joint angles",
+                    "Joint angles given end-effector position",
+                    "Forces and torques of joints",
+                    "Velocity of the end-effector"
+                ],
+                "correct": "End-effector position given joint angles"
+            },
+            {
+                "q": "What mathematical structure is commonly used to represent rotation in 3D space to avoid gimbal lock?",
+                "options": [
+                    "Quaternions",
+                    "Euler Angles",
+                    "Rotation Matrices",
+                    "Axis-Angle representation"
+                ],
+                "correct": "Quaternions"
+            },
+            {
+                "q": "What is the purpose of the Jacobian matrix in robotics?",
+                "options": [
+                    "Relates joint velocities to end-effector velocities",
+                    "Calculates the dynamic forces on a joint",
+                    "Determines the workspace limits of a manipulator",
+                    "Optimizes the path planning algorithm"
+                ],
+                "correct": "Relates joint velocities to end-effector velocities"
+            },
+            {
+                "q": "Which algorithm is commonly used for path planning in obstacle-rich environments?",
+                "options": [
+                    "RRT (Rapidly-exploring Random Tree)",
+                    "PID Control",
+                    "Kalman Filter",
+                    "Inverse Kinematics solver"
+                ],
+                "correct": "RRT (Rapidly-exploring Random Tree)"
+            },
+            {
+                "q": "In control systems, what does the 'I' in PID stand for?",
+                "options": [
+                    "Integral",
+                    "Incremental",
+                    "Internal",
+                    "Inverse"
+                ],
+                "correct": "Integral"
+            }
+        ]
+    },
+    {
+        "category": "Mechanical",
+        "topic": "Thermodynamics",
+        "difficulty": "Advanced",
+        "questions": [
+            {
+                "q": "What does the Second Law of Thermodynamics state?",
+                "options": [
+                    "Entropy of an isolated system always increases",
+                    "Energy cannot be created or destroyed",
+                    "Absolute zero cannot be reached",
+                    "Pressure is inversely proportional to volume"
+                ],
+                "correct": "Entropy of an isolated system always increases"
+            },
+            {
+                "q": "Which cycle is the theoretical maximum efficiency thermodynamic cycle?",
+                "options": [
+                    "Carnot Cycle",
+                    "Otto Cycle",
+                    "Diesel Cycle",
+                    "Rankine Cycle"
+                ],
+                "correct": "Carnot Cycle"
+            },
+            {
+                "q": "In fluid dynamics, what dimensionless number represents the ratio of inertial forces to viscous forces?",
+                "options": [
+                    "Reynolds number",
+                    "Mach number",
+                    "Prandtl number",
+                    "Nusselt number"
+                ],
+                "correct": "Reynolds number"
+            },
+            {
+                "q": "What is the specific heat capacity?",
+                "options": [
+                    "Amount of heat required to raise temperature of 1 unit mass by 1 degree",
+                    "Total thermal energy in a system",
+                    "Rate of heat transfer per unit area",
+                    "Ratio of heat capacities at constant pressure and volume"
+                ],
+                "correct": "Amount of heat required to raise temperature of 1 unit mass by 1 degree"
+            },
+            {
+                "q": "Which principle explains the lift generated by an airfoil?",
+                "options": [
+                    "Bernoulli's principle",
+                    "Archimedes' principle",
+                    "Pascal's principle",
+                    "Newton's Third Law (and Coanda effect)"
+                ],
+                "correct": "Bernoulli's principle"
+            }
+        ]
+    },
+    {
+        "category": "Security",
+        "topic": "Cryptography",
+        "difficulty": "Elite",
+        "questions": [
+            {
+                "q": "What is the primary difference between symmetric and asymmetric encryption?",
+                "options": [
+                    "Symmetric uses one key, asymmetric uses two keys",
+                    "Symmetric is slower than asymmetric",
+                    "Asymmetric cannot provide non-repudiation",
+                    "Symmetric is only used for data at rest"
+                ],
+                "correct": "Symmetric uses one key, asymmetric uses two keys"
+            },
+            {
+                "q": "Which of the following is considered a cryptographic hash function?",
+                "options": [
+                    "SHA-256",
+                    "AES-256",
+                    "RSA-2048",
+                    "Diffie-Hellman"
+                ],
+                "correct": "SHA-256"
+            },
+            {
+                "q": "What vulnerability does a buffer overflow exploit primarily target?",
+                "options": [
+                    "Memory management flaws",
+                    "Weak encryption keys",
+                    "Cross-site scripting",
+                    "SQL Injection"
+                ],
+                "correct": "Memory management flaws"
+            },
+            {
+                "q": "What is the purpose of a 'salt' in password hashing?",
+                "options": [
+                    "To defend against rainbow table attacks",
+                    "To encrypt the database connection",
+                    "To speed up the hashing process",
+                    "To verify the user's identity via MFA"
+                ],
+                "correct": "To defend against rainbow table attacks"
+            },
+            {
+                "q": "In OAuth 2.0, what token is used to obtain a new access token when it expires?",
+                "options": [
+                    "Refresh Token",
+                    "ID Token",
+                    "Authorization Grant",
+                    "Session Cookie"
+                ],
+                "correct": "Refresh Token"
+            }
+        ]
+    },
+    {
+        "category": "Bio",
+        "topic": "Genetics",
+        "difficulty": "Hard",
+        "questions": [
+            {
+                "q": "What is the function of CRISPR-Cas9 in genetic engineering?",
+                "options": [
+                    "Targeted editing of DNA sequences",
+                    "Sequencing the entire genome rapidly",
+                    "Synthesizing RNA from DNA templates",
+                    "Producing large quantities of proteins"
+                ],
+                "correct": "Targeted editing of DNA sequences"
+            },
+            {
+                "q": "What is the central dogma of molecular biology?",
+                "options": [
+                    "DNA -> RNA -> Protein",
+                    "RNA -> DNA -> Protein",
+                    "Protein -> RNA -> DNA",
+                    "DNA -> Protein -> RNA"
+                ],
+                "correct": "DNA -> RNA -> Protein"
+            },
+            {
+                "q": "Which sequencing technology is known as 'Next-Generation Sequencing' (NGS)?",
+                "options": [
+                    "Illumina sequencing",
+                    "Sanger sequencing",
+                    "Maxam-Gilbert sequencing",
+                    "Protein sequencing"
+                ],
+                "correct": "Illumina sequencing"
+            },
+            {
+                "q": "What are epigenetic modifications?",
+                "options": [
+                    "Changes in gene expression without altering DNA sequence",
+                    "Mutations that change the underlying DNA sequence",
+                    "The process of crossing over during meiosis",
+                    "The transcription of DNA to mRNA"
+                ],
+                "correct": "Changes in gene expression without altering DNA sequence"
+            },
+            {
+                "q": "What molecule carries amino acids to the ribosome during translation?",
+                "options": [
+                    "tRNA",
+                    "mRNA",
+                    "rRNA",
+                    "DNA polymerase"
+                ],
+                "correct": "tRNA"
+            }
+        ]
+    },
+    {
+        "category": "Quantum",
+        "topic": "Algorithms",
+        "difficulty": "Elite",
+        "questions": [
+            {
+                "q": "Which quantum algorithm provides an exponential speedup for factoring large integers?",
+                "options": [
+                    "Shor's Algorithm",
+                    "Grover's Algorithm",
+                    "Deutsch-Jozsa Algorithm",
+                    "Quantum Phase Estimation"
+                ],
+                "correct": "Shor's Algorithm"
+            },
+            {
+                "q": "What is the defining capability of Grover's Algorithm?",
+                "options": [
+                    "Searching an unsorted database in O(sqrt(N)) time",
+                    "Factoring primes in polynomial time",
+                    "Simulating quantum chemistry exactly",
+                    "Providing unconditionally secure key distribution"
+                ],
+                "correct": "Searching an unsorted database in O(sqrt(N)) time"
+            },
+            {
+                "q": "What is quantum entanglement?",
+                "options": [
+                    "A state where particles share properties such that one cannot be described independently",
+                    "The ability of a quantum state to exist in a superposition of multiple values",
+                    "The collapse of a wave function upon measurement",
+                    "The uncertainty principle relating position and momentum"
+                ],
+                "correct": "A state where particles share properties such that one cannot be described independently"
+            },
+            {
+                "q": "What is a 'qubit'?",
+                "options": [
+                    "The fundamental unit of quantum information",
+                    "A specialized classical processor for quantum simulation",
+                    "An error-correcting code in quantum circuits",
+                    "The measurement result of a quantum state"
+                ],
+                "correct": "The fundamental unit of quantum information"
+            },
+            {
+                "q": "What does Quantum Error Correction aim to solve?",
+                "options": [
+                    "Decoherence and computational errors from environmental noise",
+                    "The NP-Hardness of certain quantum algorithms",
+                    "The limitation of the speed of light in quantum communication",
+                    "The physical manufacturing cost of qubits"
+                ],
+                "correct": "Decoherence and computational errors from environmental noise"
+            }
+        ]
+    }
+]

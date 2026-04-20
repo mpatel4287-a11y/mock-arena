@@ -1,0 +1,194 @@
+INFO:     Started server process [23977]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46320 - "OPTIONS /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46334 - "POST /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45724 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45724 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45740 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45740 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45724 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45744 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45758 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45764 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45740 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45764 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45740 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45740 - "OPTIONS /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45764 - "OPTIONS /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45758 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45740 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36754 - "OPTIONS /start-exam?level_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36758 - "POST /start-exam?level_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36758 - "OPTIONS /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36754 - "OPTIONS /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36760 - "GET /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36760 - "GET /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57072 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57076 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57076 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57072 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57072 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57076 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49594 - "OPTIONS /courses/2/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49618 - "GET /courses/2/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49608 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49608 - "OPTIONS /courses/3/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49618 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49594 - "GET /courses/3/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49594 - "OPTIONS /courses/4/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49618 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49608 - "GET /courses/4/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49608 - "OPTIONS /courses/5/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49618 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49594 - "GET /courses/5/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49594 - "OPTIONS /courses/6/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49608 - "GET /courses/6/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49618 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49618 - "GET /courses/4/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49608 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49608 - "GET /courses/5/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49618 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56414 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56424 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56432 - "GET /users/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56424 - "GET /users/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:47294 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47294 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47294 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47294 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47304 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47306 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47306 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47310 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47310 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47310 - "OPTIONS /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47306 - "OPTIONS /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47304 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47310 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33690 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33690 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33690 - "OPTIONS /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "OPTIONS /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33710 - "GET /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33710 - "GET /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41032 - "OPTIONS /exam/15/submit-answer?question_id=7&selected_option=option_b&time_taken_seconds=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41036 - "POST /exam/15/submit-answer?question_id=7&selected_option=option_b&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41036 - "POST /exam/15/submit-answer?question_id=7&selected_option=option_b&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:52466 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52466 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48918 - "OPTIONS /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48932 - "POST /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49882 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49882 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49882 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49890 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49882 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49890 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49890 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49882 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49898 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49898 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49898 - "GET /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49898 - "GET /exam/15/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32938 - "OPTIONS /exam/15/submit-answer?question_id=4&selected_option=option_b&time_taken_seconds=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32954 - "POST /exam/15/submit-answer?question_id=4&selected_option=option_b&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:32954 - "POST /exam/15/submit-answer?question_id=4&selected_option=option_b&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:32954 - "OPTIONS /exam/15/submit-answer?question_id=4&selected_option=option_c&time_taken_seconds=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32938 - "POST /exam/15/submit-answer?question_id=4&selected_option=option_c&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:32938 - "OPTIONS /exam/15/submit-answer?question_id=4&selected_option=option_a&time_taken_seconds=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32954 - "POST /exam/15/submit-answer?question_id=4&selected_option=option_a&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:32954 - "POST /exam/15/submit-answer?question_id=4&selected_option=option_c&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:32954 - "OPTIONS /exam/15/submit-answer?question_id=4&selected_option=option_d&time_taken_seconds=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32938 - "POST /exam/15/submit-answer?question_id=4&selected_option=option_d&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:32938 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32938 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32938 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32954 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32938 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32954 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32954 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32938 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33374 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33390 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33402 - "GET /users/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:33390 - "GET /users/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54548 - "POST /login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:34116 - "POST /login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:50196 - "OPTIONS /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50198 - "POST /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51528 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51528 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51528 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51532 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51536 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51552 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51528 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51528 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51552 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51552 - "OPTIONS /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51528 - "OPTIONS /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51552 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43262 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43262 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43262 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41250 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41264 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41266 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41266 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60610 - "OPTIONS /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60624 - "POST /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36930 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36936 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36936 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36936 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36930 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36938 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36952 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36968 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36936 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36936 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36968 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36968 - "OPTIONS /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36936 - "OPTIONS /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36952 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36968 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41130 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41140 - "OPTIONS /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41130 - "GET /users/me/history HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:41148 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35446 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35460 - "OPTIONS /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35474 - "GET /users/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:35460 - "GET /users/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51442 - "OPTIONS /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51444 - "POST /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48264 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48264 - "GET /users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48270 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48264 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48270 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48264 - "GET /users/me/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48264 - "OPTIONS /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48270 - "OPTIONS /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48272 - "GET /courses/1/levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48264 - "GET /users/me/unlocked-levels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "OPTIONS /start-exam?level_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33348 - "POST /start-exam?level_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33348 - "OPTIONS /exam/16/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "OPTIONS /exam/16/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33354 - "GET /exam/16/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33354 - "GET /exam/16/questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56576 - "OPTIONS /exam/16/submit-answer?question_id=5&selected_option=option_c&time_taken_seconds=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56590 - "POST /exam/16/submit-answer?question_id=5&selected_option=option_c&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58470 - "POST /exam/16/submit-answer?question_id=5&selected_option=option_c&time_taken_seconds=15 HTTP/1.1" 422 Unprocessable Entity
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [23977]
